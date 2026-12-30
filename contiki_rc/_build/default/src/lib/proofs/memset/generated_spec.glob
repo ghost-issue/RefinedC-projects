@@ -1,0 +1,63 @@
+DIGEST de2e0cc8b07e8c227ef4a3dbe278b68f
+Fcontiki.lib.src.lib.memset.generated_spec
+R36:41 refinedc.typing.typing <> <> lib
+R91:104 contiki.lib.src.lib.memset.generated_code <> <> lib
+R154:163 contiki.lib.src.lib.memset.memset_def <> <> lib
+sec 248:251 <> spec
+R267:271 refinedc.typing.type <> typeG class
+R280:286 refinedc.typing.globals <> globalG class
+R288:289 contiki.lib.src.lib.memset.generated_spec <> Σ:1 var
+def 1217:1230 <> type_of_memset
+R1240:1246 refinedc.typing.function <> ::stdpp_scope:'fn(∀'_x_':'_x_';'_x_','_'..'_','_x_';'_x_')'_'→'_'∃'_x_':'_x_','_x_';'_x not
+R1254:1256 refinedc.typing.function <> ::stdpp_scope:'fn(∀'_x_':'_x_';'_x_','_'..'_','_x_';'_x_')'_'→'_'∃'_x_':'_x_','_x_';'_x not
+R1269:1271 refinedc.typing.function <> ::stdpp_scope:'fn(∀'_x_':'_x_';'_x_','_'..'_','_x_';'_x_')'_'→'_'∃'_x_':'_x_','_x_';'_x not
+R1296:1299 refinedc.typing.function <> ::stdpp_scope:'fn(∀'_x_':'_x_';'_x_','_'..'_','_x_';'_x_')'_'→'_'∃'_x_':'_x_','_x_';'_x not
+R1317:1320 refinedc.typing.function <> ::stdpp_scope:'fn(∀'_x_':'_x_';'_x_','_'..'_','_x_';'_x_')'_'→'_'∃'_x_':'_x_','_x_';'_x not
+R1350:1352 refinedc.typing.function <> ::stdpp_scope:'fn(∀'_x_':'_x_';'_x_','_'..'_','_x_';'_x_')'_'→'_'∃'_x_':'_x_','_x_';'_x not
+R1357:1372 refinedc.typing.function <> ::stdpp_scope:'fn(∀'_x_':'_x_';'_x_','_'..'_','_x_';'_x_')'_'→'_'∃'_x_':'_x_','_x_';'_x not
+R1375:1377 refinedc.typing.function <> ::stdpp_scope:'fn(∀'_x_':'_x_';'_x_','_'..'_','_x_';'_x_')'_'→'_'∃'_x_':'_x_','_x_';'_x not
+R1380:1382 refinedc.typing.function <> ::stdpp_scope:'fn(∀'_x_':'_x_';'_x_','_'..'_','_x_';'_x_')'_'→'_'∃'_x_':'_x_','_x_';'_x not
+R1405:1408 refinedc.typing.function <> ::stdpp_scope:'fn(∀'_x_':'_x_';'_x_','_'..'_','_x_';'_x_')'_'→'_'∃'_x_':'_x_','_x_';'_x not
+R1435:1435 refinedc.typing.function <> ::stdpp_scope:'fn(∀'_x_':'_x_';'_x_','_'..'_','_x_';'_x_')'_'→'_'∃'_x_':'_x_','_x_';'_x not
+R1260:1262 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R1257:1259 caesium.loc <> loc def
+R1263:1268 caesium.layout <> layout rec
+R1247:1247 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1249:1250 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1253:1253 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+binder 1251:1252 <> ly:4
+binder 1248:1248 <> s:5
+binder 1247:1253 <> pat:6
+R1378:1379 Stdlib.Program.Syntax <> ::type_scope:'()' not
+R1273:1276 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R1295:1295 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R1277:1294 refinedc.typing.own <> ::bi_scope:'&own' not
+R1283:1288 refinedc.typing.bytes <> uninit abbrev
+R1291:1292 contiki.lib.src.lib.memset.generated_spec <> ly:4 var
+R1272:1272 contiki.lib.src.lib.memset.generated_spec <> s:5 var
+R1303:1306 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R1316:1316 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R1307:1309 refinedc.typing.int <> int def
+R1312:1314 caesium.int_type <> i32 def
+R1321:1321 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R1332:1336 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R1349:1349 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R1337:1339 refinedc.typing.int <> int def
+R1342:1347 caesium.int_type <> size_t def
+R1322:1328 caesium.layout <> ly_size proj
+R1330:1331 contiki.lib.src.lib.memset.generated_spec <> ly:4 var
+R1353:1356 iris.bi.interface <> ::bi_scope:'True' not
+R1373:1374 Stdlib.Program.Syntax <> :::'()' not
+binder 1373:1374 <> pat:7
+R1384:1387 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R1404:1404 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R1388:1403 refinedc.typing.own <> ::bi_scope:'&own' not
+R1394:1398 refinedc.typing.singleton <> place def
+R1401:1401 contiki.lib.src.lib.memset.generated_spec <> s:5 var
+R1383:1383 contiki.lib.src.lib.memset.generated_spec <> s:5 var
+R1410:1418 refinedc.typing.type <> ::bi_scope:x_'◁ₗ'_x not
+R1434:1434 refinedc.typing.type <> ::bi_scope:x_'◁ₗ'_x not
+R1419:1428 contiki.lib.src.lib.memset.memset_def <> zero_bytes abbrev
+R1431:1432 contiki.lib.src.lib.memset.generated_spec <> ly:4 var
+R1409:1409 contiki.lib.src.lib.memset.generated_spec <> s:5 var
+R1627:1630 contiki.lib.src.lib.memset.generated_spec spec <> sec

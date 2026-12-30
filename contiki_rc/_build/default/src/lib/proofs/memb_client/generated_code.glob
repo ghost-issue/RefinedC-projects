@@ -1,0 +1,415 @@
+DIGEST 8be8791997468493565d47cbf34a97ec
+Fcontiki.lib.src.lib.memb_client.generated_code
+R28:35 caesium.notation <> <> lib
+R66:72 caesium.tactics <> <> lib
+R111:121 refinedc.typing.annotations <> <> lib
+sec 211:214 <> code
+def 230:235 <> file_0
+R239:244 Stdlib.Strings.String <> string ind
+def 287:291 <> loc_2
+R295:307 caesium.notation <> location_info ind
+R312:323 caesium.notation <> LocationInfo constr
+R325:330 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 359:363 <> loc_3
+R367:379 caesium.notation <> location_info ind
+R384:395 caesium.notation <> LocationInfo constr
+R397:402 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 430:434 <> loc_4
+R438:450 caesium.notation <> location_info ind
+R455:466 caesium.notation <> LocationInfo constr
+R468:473 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 502:506 <> loc_5
+R510:522 caesium.notation <> location_info ind
+R527:538 caesium.notation <> LocationInfo constr
+R540:545 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 574:578 <> loc_6
+R582:594 caesium.notation <> location_info ind
+R599:610 caesium.notation <> LocationInfo constr
+R612:617 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 646:650 <> loc_7
+R654:666 caesium.notation <> location_info ind
+R671:682 caesium.notation <> LocationInfo constr
+R684:689 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 718:722 <> loc_8
+R726:738 caesium.notation <> location_info ind
+R743:754 caesium.notation <> LocationInfo constr
+R756:761 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 790:794 <> loc_9
+R798:810 caesium.notation <> location_info ind
+R815:826 caesium.notation <> LocationInfo constr
+R828:833 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 862:867 <> loc_10
+R871:883 caesium.notation <> location_info ind
+R888:899 caesium.notation <> LocationInfo constr
+R901:906 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 936:941 <> loc_11
+R945:957 caesium.notation <> location_info ind
+R962:973 caesium.notation <> LocationInfo constr
+R975:980 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 1010:1015 <> loc_12
+R1019:1031 caesium.notation <> location_info ind
+R1036:1047 caesium.notation <> LocationInfo constr
+R1049:1054 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 1084:1089 <> loc_13
+R1093:1105 caesium.notation <> location_info ind
+R1110:1121 caesium.notation <> LocationInfo constr
+R1123:1128 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 1158:1163 <> loc_14
+R1167:1179 caesium.notation <> location_info ind
+R1184:1195 caesium.notation <> LocationInfo constr
+R1197:1202 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 1232:1237 <> loc_15
+R1241:1253 caesium.notation <> location_info ind
+R1258:1269 caesium.notation <> LocationInfo constr
+R1271:1276 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 1306:1311 <> loc_16
+R1315:1327 caesium.notation <> location_info ind
+R1332:1343 caesium.notation <> LocationInfo constr
+R1345:1350 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 1379:1384 <> loc_17
+R1388:1400 caesium.notation <> location_info ind
+R1405:1416 caesium.notation <> LocationInfo constr
+R1418:1423 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 1452:1457 <> loc_18
+R1461:1473 caesium.notation <> location_info ind
+R1478:1489 caesium.notation <> LocationInfo constr
+R1491:1496 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 1525:1530 <> loc_19
+R1534:1546 caesium.notation <> location_info ind
+R1551:1562 caesium.notation <> LocationInfo constr
+R1564:1569 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 1598:1603 <> loc_20
+R1607:1619 caesium.notation <> location_info ind
+R1624:1635 caesium.notation <> LocationInfo constr
+R1637:1642 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 1672:1677 <> loc_21
+R1681:1693 caesium.notation <> location_info ind
+R1698:1709 caesium.notation <> LocationInfo constr
+R1711:1716 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 1746:1751 <> loc_22
+R1755:1767 caesium.notation <> location_info ind
+R1772:1783 caesium.notation <> LocationInfo constr
+R1785:1790 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 1820:1825 <> loc_23
+R1829:1841 caesium.notation <> location_info ind
+R1846:1857 caesium.notation <> LocationInfo constr
+R1859:1864 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 1894:1899 <> loc_24
+R1903:1915 caesium.notation <> location_info ind
+R1920:1931 caesium.notation <> LocationInfo constr
+R1933:1938 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 1968:1973 <> loc_25
+R1977:1989 caesium.notation <> location_info ind
+R1994:2005 caesium.notation <> LocationInfo constr
+R2007:2012 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 2041:2046 <> loc_26
+R2050:2062 caesium.notation <> location_info ind
+R2067:2078 caesium.notation <> LocationInfo constr
+R2080:2085 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 2114:2119 <> loc_28
+R2123:2135 caesium.notation <> location_info ind
+R2140:2151 caesium.notation <> LocationInfo constr
+R2153:2158 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 2186:2191 <> loc_29
+R2195:2207 caesium.notation <> location_info ind
+R2212:2223 caesium.notation <> LocationInfo constr
+R2225:2230 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 2259:2264 <> loc_30
+R2268:2280 caesium.notation <> location_info ind
+R2285:2296 caesium.notation <> LocationInfo constr
+R2298:2303 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 2331:2336 <> loc_31
+R2340:2352 caesium.notation <> location_info ind
+R2357:2368 caesium.notation <> LocationInfo constr
+R2370:2375 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 2403:2408 <> loc_32
+R2412:2424 caesium.notation <> location_info ind
+R2429:2440 caesium.notation <> LocationInfo constr
+R2442:2447 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 2477:2482 <> loc_33
+R2486:2498 caesium.notation <> location_info ind
+R2503:2514 caesium.notation <> LocationInfo constr
+R2516:2521 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 2551:2556 <> loc_34
+R2560:2572 caesium.notation <> location_info ind
+R2577:2588 caesium.notation <> LocationInfo constr
+R2590:2595 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 2625:2630 <> loc_35
+R2634:2646 caesium.notation <> location_info ind
+R2651:2662 caesium.notation <> LocationInfo constr
+R2664:2669 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 2699:2704 <> loc_36
+R2708:2720 caesium.notation <> location_info ind
+R2725:2736 caesium.notation <> LocationInfo constr
+R2738:2743 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 2773:2778 <> loc_37
+R2782:2794 caesium.notation <> location_info ind
+R2799:2810 caesium.notation <> LocationInfo constr
+R2812:2817 contiki.lib.src.lib.memb_client.generated_code <> file_0 def
+def 2913:2943 <> struct___cerbty_unnamed_tag_486
+R2955:2964 caesium.struct <> sl_members proj
+R2969:2976 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R3012:3017 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R2977:2977 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3004:3005 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3011:3011 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2978:2981 Corelib.Init.Datatypes <> Some constr
+R3006:3010 caesium.int_type <> :::'void*' not
+def 3136:3146 <> struct_memb
+R3158:3167 caesium.struct <> sl_members proj
+R3172:3179 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3208:3215 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3243:3250 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3277:3284 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3305:3312 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3332:3337 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3180:3180 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3192:3193 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3207:3207 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3181:3184 Corelib.Init.Datatypes <> Some constr
+R3194:3202 caesium.int_type <> it_layout def
+R3204:3206 caesium.int_type <> u16 def
+R3216:3216 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3227:3228 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3242:3242 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3217:3220 Corelib.Init.Datatypes <> Some constr
+R3229:3237 caesium.int_type <> it_layout def
+R3239:3241 caesium.int_type <> u16 def
+R3251:3251 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3256:3257 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3276:3276 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3252:3255 Corelib.Init.Datatypes <> None constr
+R3258:3263 caesium.layout <> Layout constr
+R3285:3285 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3297:3298 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3304:3304 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3286:3289 Corelib.Init.Datatypes <> Some constr
+R3299:3303 caesium.int_type <> :::'void*' not
+R3313:3313 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3324:3325 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3331:3331 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3314:3317 Corelib.Init.Datatypes <> Some constr
+R3326:3330 caesium.int_type <> :::'void*' not
+def 3457:3472 <> impl_memb_client
+R3512:3514 caesium.loc <> loc def
+binder 3475:3491 <> global_memb_alloc:1
+binder 3493:3508 <> global_memb_free:2
+R3518:3525 caesium.lang <> function rec
+R3537:3542 caesium.lang <> f_args proj
+R3579:3590 caesium.lang <> f_local_vars proj
+R3627:3632 caesium.lang <> f_init proj
+R3647:3652 caesium.lang <> f_code proj
+R3547:3554 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R3567:3572 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R3555:3555 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3559:3560 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3566:3566 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3561:3565 caesium.int_type <> :::'void*' not
+R3595:3602 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R3615:3620 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R3603:3603 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3607:3608 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3614:3614 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3609:3613 caesium.int_type <> :::'void*' not
+R4141:4149 stdpp.base <> ::stdpp_scope:x_'$'_x not
+R4875:4883 stdpp.base <> ::stdpp_scope:x_'$'_x not
+R4951:4959 stdpp.base <> ::stdpp_scope:x_'$'_x not
+R5022:5023 stdpp.base <> ::stdpp_scope:x_'$'_x not
+R5024:5026 stdpp.base <> ::stdpp_scope:'∅' not
+R4960:4962 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R4967:4978 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R5013:5021 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R4979:4987 caesium.notation <> ::expr_scope:'locinfo:'_x_';'_x not
+R4993:5003 caesium.notation <> ::expr_scope:'locinfo:'_x_';'_x not
+R4988:4992 contiki.lib.src.lib.memb_client.generated_code <> loc_4 def
+R5004:5007 caesium.lang <> Goto constr
+R4884:4886 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R4891:4902 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R4942:4950 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R4903:4911 caesium.notation <> ::expr_scope:'locinfo:'_x_';'_x not
+R4918:4928 caesium.notation <> ::expr_scope:'locinfo:'_x_';'_x not
+R4912:4917 contiki.lib.src.lib.memb_client.generated_code <> loc_26 def
+R4929:4934 caesium.lang <> Return constr
+R4937:4940 caesium.val <> VOID def
+R4150:4152 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R4157:4168 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R4866:4874 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R4169:4177 caesium.notation <> ::expr_scope:'locinfo:'_x_';'_x not
+R4183:4193 caesium.notation <> ::expr_scope:'locinfo:'_x_';'_x not
+R4178:4182 contiki.lib.src.lib.memb_client.generated_code <> loc_4 def
+R4194:4200 caesium.notation <> ::expr_scope:'assert{'_x_'}'_':'_x_';'_x not
+R4210:4213 caesium.notation <> ::expr_scope:'assert{'_x_'}'_':'_x_';'_x not
+R4479:4490 caesium.notation <> ::expr_scope:'assert{'_x_'}'_':'_x_';'_x not
+R4201:4205 caesium.struct <> IntOp constr
+R4207:4209 caesium.int_type <> i32 def
+R4214:4221 caesium.notation <> LocInfoE abbrev
+R4231:4231 caesium.notation <> ::expr_scope:x_'='_'{'_x_','_x_','_x_'}'_x not
+R4418:4421 caesium.notation <> ::expr_scope:x_'='_'{'_x_','_x_','_x_'}'_x not
+R4431:4432 caesium.notation <> ::expr_scope:x_'='_'{'_x_','_x_','_x_'}'_x not
+R4442:4443 caesium.notation <> ::expr_scope:x_'='_'{'_x_','_x_','_x_'}'_x not
+R4447:4449 caesium.notation <> ::expr_scope:x_'='_'{'_x_','_x_','_x_'}'_x not
+R4477:4477 caesium.notation <> ::expr_scope:x_'='_'{'_x_','_x_','_x_'}'_x not
+R4444:4446 caesium.int_type <> i32 def
+R4422:4426 caesium.struct <> IntOp constr
+R4428:4430 caesium.int_type <> i32 def
+R4433:4437 caesium.struct <> IntOp constr
+R4439:4441 caesium.int_type <> i32 def
+R4232:4239 caesium.notation <> LocInfoE abbrev
+R4249:4252 caesium.lang <> Call constr
+R4255:4262 caesium.notation <> LocInfoE abbrev
+R4272:4287 contiki.lib.src.lib.memb_client.generated_code <> global_memb_free:2 var
+R4264:4269 contiki.lib.src.lib.memb_client.generated_code <> loc_19 def
+R4291:4293 lithium.base <> ::list_scope:'[@{'_x_'}'_x_';'_x_';'_'..'_';'_x_']' not
+R4298:4299 lithium.base <> ::list_scope:'[@{'_x_'}'_x_';'_x_';'_'..'_';'_x_']' not
+R4352:4362 lithium.base <> ::list_scope:'[@{'_x_'}'_x_';'_x_';'_'..'_';'_x_']' not
+R4415:4416 lithium.base <> ::list_scope:'[@{'_x_'}'_x_';'_x_';'_'..'_';'_x_']' not
+R4294:4297 caesium.lang <> expr ind
+R4300:4307 caesium.notation <> LocInfoE abbrev
+R4317:4320 caesium.notation <> ::expr_scope:'use{'_x_'}'_x not
+R4326:4328 caesium.notation <> ::expr_scope:'use{'_x_'}'_x not
+R4350:4350 caesium.notation <> ::expr_scope:'use{'_x_'}'_x not
+R4321:4325 caesium.struct <> PtrOp constr
+R4329:4336 caesium.notation <> LocInfoE abbrev
+R4338:4343 contiki.lib.src.lib.memb_client.generated_code <> loc_21 def
+R4309:4314 contiki.lib.src.lib.memb_client.generated_code <> loc_20 def
+R4363:4370 caesium.notation <> LocInfoE abbrev
+R4380:4383 caesium.notation <> ::expr_scope:'use{'_x_'}'_x not
+R4389:4391 caesium.notation <> ::expr_scope:'use{'_x_'}'_x not
+R4413:4413 caesium.notation <> ::expr_scope:'use{'_x_'}'_x not
+R4384:4388 caesium.struct <> PtrOp constr
+R4392:4399 caesium.notation <> LocInfoE abbrev
+R4401:4406 contiki.lib.src.lib.memb_client.generated_code <> loc_23 def
+R4372:4377 contiki.lib.src.lib.memb_client.generated_code <> loc_22 def
+R4241:4246 contiki.lib.src.lib.memb_client.generated_code <> loc_17 def
+R4450:4457 caesium.notation <> LocInfoE abbrev
+R4467:4469 caesium.val <> i2v def
+R4473:4475 caesium.int_type <> i32 def
+R4459:4464 contiki.lib.src.lib.memb_client.generated_code <> loc_24 def
+R4223:4228 contiki.lib.src.lib.memb_client.generated_code <> loc_16 def
+R4491:4499 caesium.notation <> ::expr_scope:'locinfo:'_x_';'_x not
+R4505:4515 caesium.notation <> ::expr_scope:'locinfo:'_x_';'_x not
+R4500:4504 contiki.lib.src.lib.memb_client.generated_code <> loc_5 def
+R4516:4522 caesium.notation <> ::expr_scope:'assert{'_x_'}'_':'_x_';'_x not
+R4532:4535 caesium.notation <> ::expr_scope:'assert{'_x_'}'_':'_x_';'_x not
+R4841:4852 caesium.notation <> ::expr_scope:'assert{'_x_'}'_':'_x_';'_x not
+R4523:4527 caesium.struct <> IntOp constr
+R4529:4531 caesium.int_type <> i32 def
+R4536:4543 caesium.notation <> LocInfoE abbrev
+R4552:4552 caesium.notation <> ::expr_scope:x_'='_'{'_x_','_x_','_x_'}'_x not
+R4737:4740 caesium.notation <> ::expr_scope:x_'='_'{'_x_','_x_','_x_'}'_x not
+R4750:4751 caesium.notation <> ::expr_scope:x_'='_'{'_x_','_x_','_x_'}'_x not
+R4761:4762 caesium.notation <> ::expr_scope:x_'='_'{'_x_','_x_','_x_'}'_x not
+R4766:4768 caesium.notation <> ::expr_scope:x_'='_'{'_x_','_x_','_x_'}'_x not
+R4839:4839 caesium.notation <> ::expr_scope:x_'='_'{'_x_','_x_','_x_'}'_x not
+R4763:4765 caesium.int_type <> i32 def
+R4741:4745 caesium.struct <> IntOp constr
+R4747:4749 caesium.int_type <> i32 def
+R4752:4756 caesium.struct <> IntOp constr
+R4758:4760 caesium.int_type <> i32 def
+R4553:4560 caesium.notation <> LocInfoE abbrev
+R4569:4572 caesium.lang <> Call constr
+R4575:4582 caesium.notation <> LocInfoE abbrev
+R4591:4606 contiki.lib.src.lib.memb_client.generated_code <> global_memb_free:2 var
+R4584:4588 contiki.lib.src.lib.memb_client.generated_code <> loc_9 def
+R4610:4612 lithium.base <> ::list_scope:'[@{'_x_'}'_x_';'_x_';'_'..'_';'_x_']' not
+R4617:4618 lithium.base <> ::list_scope:'[@{'_x_'}'_x_';'_x_';'_'..'_';'_x_']' not
+R4671:4681 lithium.base <> ::list_scope:'[@{'_x_'}'_x_';'_x_';'_'..'_';'_x_']' not
+R4734:4735 lithium.base <> ::list_scope:'[@{'_x_'}'_x_';'_x_';'_'..'_';'_x_']' not
+R4613:4616 caesium.lang <> expr ind
+R4619:4626 caesium.notation <> LocInfoE abbrev
+R4636:4639 caesium.notation <> ::expr_scope:'use{'_x_'}'_x not
+R4645:4647 caesium.notation <> ::expr_scope:'use{'_x_'}'_x not
+R4669:4669 caesium.notation <> ::expr_scope:'use{'_x_'}'_x not
+R4640:4644 caesium.struct <> PtrOp constr
+R4648:4655 caesium.notation <> LocInfoE abbrev
+R4657:4662 contiki.lib.src.lib.memb_client.generated_code <> loc_11 def
+R4628:4633 contiki.lib.src.lib.memb_client.generated_code <> loc_10 def
+R4682:4689 caesium.notation <> LocInfoE abbrev
+R4699:4702 caesium.notation <> ::expr_scope:'use{'_x_'}'_x not
+R4708:4710 caesium.notation <> ::expr_scope:'use{'_x_'}'_x not
+R4732:4732 caesium.notation <> ::expr_scope:'use{'_x_'}'_x not
+R4703:4707 caesium.struct <> PtrOp constr
+R4711:4718 caesium.notation <> LocInfoE abbrev
+R4720:4725 contiki.lib.src.lib.memb_client.generated_code <> loc_13 def
+R4691:4696 contiki.lib.src.lib.memb_client.generated_code <> loc_12 def
+R4562:4566 contiki.lib.src.lib.memb_client.generated_code <> loc_7 def
+R4769:4776 caesium.notation <> LocInfoE abbrev
+R4786:4789 caesium.lang <> UnOp constr
+R4791:4795 caesium.lang <> NegOp constr
+R4798:4802 caesium.struct <> IntOp constr
+R4804:4806 caesium.int_type <> i32 def
+R4810:4817 caesium.notation <> LocInfoE abbrev
+R4827:4829 caesium.val <> i2v def
+R4833:4835 caesium.int_type <> i32 def
+R4819:4824 contiki.lib.src.lib.memb_client.generated_code <> loc_15 def
+R4778:4783 contiki.lib.src.lib.memb_client.generated_code <> loc_14 def
+R4545:4549 contiki.lib.src.lib.memb_client.generated_code <> loc_6 def
+R4853:4858 caesium.lang <> Return constr
+R4861:4864 caesium.val <> VOID def
+R3665:3667 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R3672:3683 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R4132:4140 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R3687:3691 caesium.notation <> ::expr_scope:x_'<-{'_x_'}'_x_';'_x not
+R3697:3709 caesium.notation <> ::expr_scope:x_'<-{'_x_'}'_x_';'_x not
+R3834:3844 caesium.notation <> ::expr_scope:x_'<-{'_x_'}'_x_';'_x not
+R3692:3696 caesium.struct <> PtrOp constr
+R3710:3717 caesium.notation <> LocInfoE abbrev
+R3727:3730 caesium.lang <> Call constr
+R3733:3740 caesium.notation <> LocInfoE abbrev
+R3750:3766 contiki.lib.src.lib.memb_client.generated_code <> global_memb_alloc:1 var
+R3742:3747 contiki.lib.src.lib.memb_client.generated_code <> loc_35 def
+R3770:3772 lithium.base <> ::list_scope:'[@{'_x_'}'_x_']' not
+R3777:3778 lithium.base <> ::list_scope:'[@{'_x_'}'_x_']' not
+R3831:3832 lithium.base <> ::list_scope:'[@{'_x_'}'_x_']' not
+R3773:3776 caesium.lang <> expr ind
+R3779:3786 caesium.notation <> LocInfoE abbrev
+R3796:3799 caesium.notation <> ::expr_scope:'use{'_x_'}'_x not
+R3805:3807 caesium.notation <> ::expr_scope:'use{'_x_'}'_x not
+R3829:3829 caesium.notation <> ::expr_scope:'use{'_x_'}'_x not
+R3800:3804 caesium.struct <> PtrOp constr
+R3808:3815 caesium.notation <> LocInfoE abbrev
+R3817:3822 contiki.lib.src.lib.memb_client.generated_code <> loc_37 def
+R3788:3793 contiki.lib.src.lib.memb_client.generated_code <> loc_36 def
+R3719:3724 contiki.lib.src.lib.memb_client.generated_code <> loc_33 def
+R3845:3853 caesium.notation <> ::expr_scope:'locinfo:'_x_';'_x not
+R3860:3870 caesium.notation <> ::expr_scope:'locinfo:'_x_';'_x not
+R3854:3859 contiki.lib.src.lib.memb_client.generated_code <> loc_29 def
+R3871:3873 caesium.notation <> ::expr_scope:'if{'_x_','_x_'}'_':'_x_'then'_x_'else'_x not
+R3883:3884 caesium.notation <> ::expr_scope:'if{'_x_','_x_'}'_':'_x_'then'_x_'else'_x not
+R3894:3896 caesium.notation <> ::expr_scope:'if{'_x_','_x_'}'_':'_x_'then'_x_'else'_x not
+R4015:4036 caesium.notation <> ::expr_scope:'if{'_x_','_x_'}'_':'_x_'then'_x_'else'_x not
+R4074:4095 caesium.notation <> ::expr_scope:'if{'_x_','_x_'}'_':'_x_'then'_x_'else'_x not
+R3874:3878 caesium.struct <> IntOp constr
+R3880:3882 caesium.int_type <> i32 def
+R3885:3888 Corelib.Init.Datatypes <> Some constr
+R3897:3904 caesium.notation <> LocInfoE abbrev
+R3914:3914 caesium.notation <> ::expr_scope:x_'='_'{'_x_','_x_','_x_'}'_x not
+R3967:3970 caesium.notation <> ::expr_scope:x_'='_'{'_x_','_x_','_x_'}'_x not
+R3976:3977 caesium.notation <> ::expr_scope:x_'='_'{'_x_','_x_','_x_'}'_x not
+R3983:3984 caesium.notation <> ::expr_scope:x_'='_'{'_x_','_x_','_x_'}'_x not
+R3988:3990 caesium.notation <> ::expr_scope:x_'='_'{'_x_','_x_','_x_'}'_x not
+R4013:4013 caesium.notation <> ::expr_scope:x_'='_'{'_x_','_x_','_x_'}'_x not
+R3985:3987 caesium.int_type <> i32 def
+R3971:3975 caesium.struct <> PtrOp constr
+R3978:3982 caesium.struct <> PtrOp constr
+R3915:3922 caesium.notation <> LocInfoE abbrev
+R3932:3935 caesium.notation <> ::expr_scope:'use{'_x_'}'_x not
+R3941:3943 caesium.notation <> ::expr_scope:'use{'_x_'}'_x not
+R3965:3965 caesium.notation <> ::expr_scope:'use{'_x_'}'_x not
+R3936:3940 caesium.struct <> PtrOp constr
+R3944:3951 caesium.notation <> LocInfoE abbrev
+R3953:3958 contiki.lib.src.lib.memb_client.generated_code <> loc_31 def
+R3924:3929 contiki.lib.src.lib.memb_client.generated_code <> loc_30 def
+R3991:3998 caesium.notation <> LocInfoE abbrev
+R4008:4011 caesium.val <> NULL def
+R4000:4005 contiki.lib.src.lib.memb_client.generated_code <> loc_32 def
+R3906:3911 contiki.lib.src.lib.memb_client.generated_code <> loc_29 def
+R4037:4045 caesium.notation <> ::expr_scope:'locinfo:'_x_';'_x not
+R4052:4064 caesium.notation <> ::expr_scope:'locinfo:'_x_';'_x not
+R4046:4051 contiki.lib.src.lib.memb_client.generated_code <> loc_26 def
+R4065:4068 caesium.lang <> Goto constr
+R4096:4104 caesium.notation <> ::expr_scope:'locinfo:'_x_';'_x not
+R4110:4122 caesium.notation <> ::expr_scope:'locinfo:'_x_';'_x not
+R4105:4109 contiki.lib.src.lib.memb_client.generated_code <> loc_4 def
+R4123:4126 caesium.lang <> Goto constr
+R5046:5049 contiki.lib.src.lib.memb_client.generated_code code <> sec

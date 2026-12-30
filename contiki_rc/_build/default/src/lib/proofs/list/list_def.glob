@@ -1,0 +1,102 @@
+DIGEST 25a7533b9d0f6f1439de53e3984c6750
+Fcontiki.lib.src.lib.list.list_def
+R36:41 refinedc.typing.typing <> <> lib
+R89:102 contiki.lib.src.lib.list.generated_code <> <> lib
+def 337:343 <> list_rm
+R350:352 caesium.loc <> loc def
+binder 346:346 <> x:1
+R361:364 Corelib.Init.Datatypes <> list ind
+R366:368 caesium.loc <> loc def
+binder 356:357 <> ps:2
+R373:376 Corelib.Init.Datatypes <> list ind
+R378:380 caesium.loc <> loc def
+R385:390 stdpp.base <> filter def
+R408:409 contiki.lib.src.lib.list.list_def <> ps:2 var
+R393:395 Stdlib.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R397:398 Stdlib.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 396:396 <> y:3
+R400:404 Stdlib.Unicode.Utf8_core <> ::type_scope:x_'≠'_x not
+R399:399 contiki.lib.src.lib.list.list_def <> y:3 var
+R405:405 contiki.lib.src.lib.list.list_def <> x:1 var
+def 495:506 <> insert_after
+R515:517 caesium.loc <> loc def
+binder 509:509 <> x:4
+binder 511:511 <> y:5
+R526:529 Corelib.Init.Datatypes <> list ind
+R531:533 caesium.loc <> loc def
+binder 521:522 <> ps:6
+R538:541 Corelib.Init.Datatypes <> list ind
+R543:545 caesium.loc <> loc def
+R558:559 contiki.lib.src.lib.list.list_def <> ps:6 var
+R570:571 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R576:577 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R584:587 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R595:597 Corelib.ssr.ssreflect <> ::general_if_scope:'if'_x_'then'_x_'else'_x not
+R612:617 Corelib.ssr.ssreflect <> ::general_if_scope:'if'_x_'then'_x_'else'_x not
+R631:636 Corelib.ssr.ssreflect <> ::general_if_scope:'if'_x_'then'_x_'else'_x not
+R638:641 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R642:653 contiki.lib.src.lib.list.list_def <> insert_after:7 def
+R657:657 contiki.lib.src.lib.list.list_def <> y:5 var
+R655:655 contiki.lib.src.lib.list.list_def <> x:4 var
+R619:622 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R624:627 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R623:623 contiki.lib.src.lib.list.list_def <> y:5 var
+R598:603 stdpp.base <> decide def
+R607:609 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R610:610 contiki.lib.src.lib.list.list_def <> x:4 var
+def 755:770 <> list_insert_spec
+R780:785 Corelib.Init.Datatypes <> option ind
+R787:789 caesium.loc <> loc def
+binder 773:776 <> prev:9
+R797:799 caesium.loc <> loc def
+binder 793:793 <> y:10
+R808:811 Corelib.Init.Datatypes <> list ind
+R813:815 caesium.loc <> loc def
+binder 803:804 <> ps:11
+R820:823 Corelib.Init.Datatypes <> list ind
+R825:827 caesium.loc <> loc def
+R840:843 contiki.lib.src.lib.list.list_def <> prev:9 var
+R854:857 Corelib.Init.Datatypes <> None constr
+R863:866 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R862:862 contiki.lib.src.lib.list.list_def <> y:10 var
+R867:873 contiki.lib.src.lib.list.list_def <> list_rm def
+R875:875 contiki.lib.src.lib.list.list_def <> y:10 var
+R877:878 contiki.lib.src.lib.list.list_def <> ps:11 var
+R884:887 Corelib.Init.Datatypes <> Some constr
+R894:905 contiki.lib.src.lib.list.list_def <> insert_after def
+R909:909 contiki.lib.src.lib.list.list_def <> y:10 var
+R912:918 contiki.lib.src.lib.list.list_def <> list_rm def
+R920:920 contiki.lib.src.lib.list.list_def <> y:10 var
+R922:923 contiki.lib.src.lib.list.list_def <> ps:11 var
+sec 1008:1012 <> types
+R1028:1032 refinedc.typing.type <> typeG class
+def 1292:1299 <> node_ref
+R1303:1306 refinedc.typing.type <> type rec
+R1318:1323 refinedc.typing.type <> ty_own proj
+R1356:1369 refinedc.typing.type <> ty_has_op_type proj
+R1394:1403 refinedc.typing.type <> ty_own_val proj
+R1378:1382 stdpp.base <> ::type_scope:'False' not
+binder 1325:1326 <> β:15
+binder 1328:1328 <> l:16
+R1333:1345 caesium.ghost_state <> loc_in_bounds def
+R1347:1347 contiki.lib.src.lib.list.list_def <> l:16 var
+R1410:1413 iris.bi.interface <> ::bi_scope:'True' not
+def 1829:1837 <> node_item
+R1845:1848 Corelib.Init.Datatypes <> list ind
+R1850:1852 caesium.loc <> loc def
+binder 1840:1841 <> ps:17
+R1863:1865 caesium.loc <> loc def
+binder 1856:1859 <> item:18
+R1870:1873 refinedc.typing.type <> type rec
+R1882:1884 Corelib.ssr.ssreflect <> ::general_if_scope:'if'_x_'then'_x_'else'_x not
+R1905:1910 Corelib.ssr.ssreflect <> ::general_if_scope:'if'_x_'then'_x_'else'_x not
+R1919:1924 Corelib.ssr.ssreflect <> ::general_if_scope:'if'_x_'then'_x_'else'_x not
+R1925:1930 refinedc.typing.bytes <> uninit abbrev
+R1932:1942 contiki.lib.src.lib.list.generated_code <> struct_list def
+R1911:1918 contiki.lib.src.lib.list.list_def <> node_ref def
+R1885:1890 stdpp.base <> decide def
+R1897:1901 stdpp.base <> ::stdpp_scope:x_'∈'_x not
+R1893:1896 contiki.lib.src.lib.list.list_def <> item:18 var
+R1902:1903 contiki.lib.src.lib.list.list_def <> ps:17 var
+R1949:1953 contiki.lib.src.lib.list.list_def types <> sec
+R2019:2027 contiki.lib.src.lib.list.list_def <> node_item def

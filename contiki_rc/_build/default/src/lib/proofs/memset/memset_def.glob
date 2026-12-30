@@ -1,0 +1,17 @@
+DIGEST 7b26324de51fdd4a95c084c2817982f6
+Fcontiki.lib.src.lib.memset.memset_def
+R36:41 refinedc.typing.typing <> <> lib
+def 149:160 <> is_zero_byte
+R167:171 caesium.val <> mbyte ind
+binder 163:163 <> b:1
+R184:187 Stdlib.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+R189:190 Stdlib.Unicode.Utf8_core <> ::type_scope:'∃'_x_'..'_x_','_x not
+binder 188:188 <> p:2
+R192:194 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R191:191 contiki.lib.src.lib.memset.memset_def <> b:1 var
+R195:199 caesium.val <> MByte constr
+R201:205 caesium.byte <> byte0 def
+R207:207 contiki.lib.src.lib.memset.memset_def <> p:2 var
+abbrev 285:294 <> zero_bytes
+R300:307 refinedc.typing.bytes <> bytewise def
+R309:320 contiki.lib.src.lib.memset.memset_def <> is_zero_byte def

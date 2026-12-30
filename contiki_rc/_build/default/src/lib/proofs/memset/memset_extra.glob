@@ -1,0 +1,281 @@
+DIGEST 683c45d3cb35f5a4b1c275a81bede857
+Fcontiki.lib.src.lib.memset.memset_extra
+R36:41 refinedc.typing.typing <> <> lib
+R91:100 contiki.lib.src.lib.memset.memset_def <> <> lib
+sec 144:149 <> memset
+R165:169 refinedc.typing.type <> typeG class
+prf 185:201 <> has_layout_loc_u8
+binder 203:203 <> l:3
+R208:225 caesium.loc <> ::stdpp_scope:x_'`has_layout_loc`'_x not
+R207:207 contiki.lib.src.lib.memset.memset_extra <> l:3 var
+R226:227 caesium.int_type <> u8 def
+R243:256 caesium.loc <> has_layout_loc def
+R259:268 caesium.loc <> aligned_to def
+R300:301 stdpp.base <> :::x_'.2' not
+R307:315 Stdlib.ZArith.BinInt Z mul_1_r thm
+prf 332:343 <> layout_wf_u8
+R347:355 caesium.layout <> layout_wf def
+R357:358 caesium.int_type <> u8 def
+R379:391 caesium.layout <> layout_wf_mod thm
+prf 408:422 <> uninit_array_u8
+binder 424:424 <> l:4
+binder 426:427 <> ly:5
+R453:458 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R436:443 refinedc.typing.type <> ::bi_scope:x_'◁ₗ'_x not
+R444:449 refinedc.typing.bytes <> uninit abbrev
+R451:452 contiki.lib.src.lib.memset.memset_extra <> ly:5 var
+R435:435 contiki.lib.src.lib.memset.memset_extra <> l:4 var
+R486:490 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R459:461 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R483:485 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R463:480 caesium.loc <> ::stdpp_scope:x_'`has_layout_loc`'_x not
+R462:462 contiki.lib.src.lib.memset.memset_extra <> l:4 var
+R481:482 contiki.lib.src.lib.memset.memset_extra <> ly:5 var
+R492:499 refinedc.typing.type <> ::bi_scope:x_'◁ₗ'_x not
+R500:504 refinedc.typing.array <> array def
+R506:507 caesium.int_type <> u8 def
+R510:518 stdpp.list_basics list replicate def
+R534:539 refinedc.typing.bytes <> uninit abbrev
+R541:542 caesium.int_type <> u8 def
+R521:527 caesium.layout <> ly_size proj
+R529:530 contiki.lib.src.lib.memset.memset_extra <> ly:5 var
+R491:491 contiki.lib.src.lib.memset.memset_extra <> l:4 var
+R577:604 refinedc.typing.array <> array_replicate_uninit_equiv thm
+R615:626 contiki.lib.src.lib.memset.memset_extra <> layout_wf_u8 thm
+R634:648 refinedc.typing.bytes <> uninit_own_spec thm
+R755:771 contiki.lib.src.lib.memset.memset_extra <> has_layout_loc_u8 thm
+R783:796 caesium.val <> has_layout_val def
+R857:859 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R816:822 caesium.layout <> ly_size proj
+R825:839 caesium.layout <> mk_array_layout def
+R841:842 caesium.int_type <> u8 def
+R845:851 caesium.layout <> ly_size proj
+R862:864 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R865:871 caesium.layout <> ly_size proj
+prf 911:933 <> subsume_uninit_array_u8
+binder 935:935 <> A:6
+binder 937:937 <> M:7
+binder 939:939 <> l:8
+binder 941:942 <> ly:9
+binder 944:946 <> tys:10
+binder 948:948 <> T:11
+R956:956 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R1061:1070 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R984:989 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R957:959 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R981:983 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R961:978 caesium.loc <> ::stdpp_scope:x_'`has_layout_loc`'_x not
+R960:960 contiki.lib.src.lib.memset.memset_extra <> l:8 var
+R979:980 contiki.lib.src.lib.memset.memset_extra <> ly:9 var
+R990:992 lithium.definitions <> ::bi_scope:'‖'_x_'‖'_x not
+R994:997 lithium.definitions <> ::bi_scope:'‖'_x_'‖'_x not
+R993:993 contiki.lib.src.lib.memset.memset_extra <> M:7 var
+R998:1001 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R1003:1004 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 1002:1002 <> x:12
+R1053:1057 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R1005:1007 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R1050:1052 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R1013:1015 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1008:1010 contiki.lib.src.lib.memset.memset_extra <> tys:10 var
+R1012:1012 contiki.lib.src.lib.memset.memset_extra <> x:12 var
+R1016:1024 stdpp.list_basics list replicate def
+R1040:1045 refinedc.typing.bytes <> uninit abbrev
+R1047:1048 caesium.int_type <> u8 def
+R1027:1033 caesium.layout <> ly_size proj
+R1035:1036 contiki.lib.src.lib.memset.memset_extra <> ly:9 var
+R1058:1058 contiki.lib.src.lib.memset.memset_extra <> T:11 var
+R1060:1060 contiki.lib.src.lib.memset.memset_extra <> x:12 var
+R1071:1077 lithium.definitions <> subsume def
+R1140:1140 contiki.lib.src.lib.memset.memset_extra <> T:11 var
+R1103:1105 Stdlib.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R1111:1112 Stdlib.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R1110:1110 contiki.lib.src.lib.memset.memset_extra <> A:6 var
+binder 1106:1106 <> x:13
+R1114:1121 refinedc.typing.type <> ::bi_scope:x_'◁ₗ'_x not
+R1122:1126 refinedc.typing.array <> array def
+R1128:1129 caesium.int_type <> u8 def
+R1132:1134 contiki.lib.src.lib.memset.memset_extra <> tys:10 var
+R1136:1136 contiki.lib.src.lib.memset.memset_extra <> x:13 var
+R1113:1113 contiki.lib.src.lib.memset.memset_extra <> l:8 var
+R1100:1100 contiki.lib.src.lib.memset.memset_extra <> M:7 var
+R1081:1088 refinedc.typing.type <> ::bi_scope:x_'◁ₗ'_x not
+R1089:1094 refinedc.typing.bytes <> uninit abbrev
+R1096:1097 contiki.lib.src.lib.memset.memset_extra <> ly:9 var
+R1080:1080 contiki.lib.src.lib.memset.memset_extra <> l:8 var
+R1183:1183 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1199:1204 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1209:1209 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1184:1198 contiki.lib.src.lib.memset.memset_extra <> uninit_array_u8 thm
+R1233:1233 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1238:1243 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1250:1250 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+def 1324:1351 <> subsume_uninit_array_u8_inst
+R1356:1365 lithium.proof_state <> :::'[instance'_x_']' not
+R1389:1389 lithium.proof_state <> :::'[instance'_x_']' not
+R1366:1388 contiki.lib.src.lib.memset.memset_extra <> subsume_uninit_array_u8 thm
+R1419:1446 contiki.lib.src.lib.memset.memset_extra <> subsume_uninit_array_u8_inst def
+prf 1462:1474 <> zero_int_byte
+binder 1476:1476 <> l:14
+R1499:1504 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R1481:1488 refinedc.typing.type <> ::bi_scope:x_'◁ₗ'_x not
+R1490:1492 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R1493:1495 refinedc.typing.int <> int def
+R1497:1498 caesium.int_type <> u8 def
+R1480:1480 contiki.lib.src.lib.memset.memset_extra <> l:14 var
+R1505:1508 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R1510:1511 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 1509:1509 <> b:15
+R1521:1525 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R1513:1517 caesium.ghost_state <> ::bi_scope:x_'↦'_x not
+R1512:1512 contiki.lib.src.lib.memset.memset_extra <> l:14 var
+R1518:1518 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R1520:1520 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R1519:1519 contiki.lib.src.lib.memset.memset_extra <> b:15 var
+R1526:1528 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R1543:1545 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R1529:1540 contiki.lib.src.lib.memset.memset_def <> is_zero_byte def
+R1542:1542 contiki.lib.src.lib.memset.memset_extra <> b:15 var
+R1568:1570 refinedc.typing.int <> int def
+R1633:1647 caesium.val <> val_to_Z_length thm
+R1744:1751 caesium.val <> val_to_Z def
+R1831:1837 caesium.byte <> byte_eq thm
+prf 1867:1882 <> array_zero_bytes
+binder 1884:1884 <> l:16
+binder 1886:1886 <> n:17
+R1938:1943 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R1895:1902 refinedc.typing.type <> ::bi_scope:x_'◁ₗ'_x not
+R1903:1907 refinedc.typing.array <> array def
+R1909:1910 caesium.int_type <> u8 def
+R1913:1921 stdpp.list_basics list replicate def
+R1927:1929 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R1930:1932 refinedc.typing.int <> int def
+R1934:1935 caesium.int_type <> u8 def
+R1923:1923 contiki.lib.src.lib.memset.memset_extra <> n:17 var
+R1894:1894 contiki.lib.src.lib.memset.memset_extra <> l:16 var
+R1944:1947 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R1949:1950 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 1948:1948 <> v:18
+R1958:1962 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R1952:1956 caesium.ghost_state <> ::bi_scope:x_'↦'_x not
+R1951:1951 contiki.lib.src.lib.memset.memset_extra <> l:16 var
+R1957:1957 contiki.lib.src.lib.memset.memset_extra <> v:18 var
+R1981:1985 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R1963:1965 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R1978:1980 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R1974:1976 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1966:1971 Corelib.Init.Datatypes <> length def
+R1973:1973 contiki.lib.src.lib.memset.memset_extra <> v:18 var
+R1977:1977 contiki.lib.src.lib.memset.memset_extra <> n:17 var
+R1986:1988 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R2010:2012 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R1989:1994 Corelib.Lists.ListDef <> Forall ind
+R2009:2009 contiki.lib.src.lib.memset.memset_extra <> v:18 var
+R1996:2007 contiki.lib.src.lib.memset.memset_def <> is_zero_byte def
+R2035:2040 refinedc.typing.type <> ty_own proj
+R2133:2134 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R2140:2154 caesium.ghost_state <> heap_mapsto_nil thm
+R2181:2181 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2203:2208 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2213:2213 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2182:2202 caesium.ghost_state <> loc_in_bounds_shorten thm
+R2259:2270 caesium.loc <> offset_loc_0 thm
+R2288:2299 caesium.loc <> offset_loc_S thm
+R2316:2316 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2342:2347 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2352:2352 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2317:2341 caesium.ghost_state <> loc_in_bounds_split_mul_S thm
+R2382:2382 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2396:2401 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2406:2406 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2383:2395 contiki.lib.src.lib.memset.memset_extra <> zero_int_byte thm
+R2439:2439 iris.proofmode.ltac_tactics <> :::'('_x_'$!'_x_'..'_x_'with'_x_')' not
+R2444:2448 iris.proofmode.ltac_tactics <> :::'('_x_'$!'_x_'..'_x_'with'_x_')' not
+R2466:2472 iris.proofmode.ltac_tactics <> :::'('_x_'$!'_x_'..'_x_'with'_x_')' not
+R2483:2483 iris.proofmode.ltac_tactics <> :::'('_x_'$!'_x_'..'_x_'with'_x_')' not
+R2450:2457 caesium.loc <> ::loc_scope:x_'offset{'_x_'}ₗ'_x not
+R2460:2464 caesium.loc <> ::loc_scope:x_'offset{'_x_'}ₗ'_x not
+R2458:2459 caesium.int_type <> u8 def
+R2517:2528 caesium.loc <> offset_loc_1 thm
+R2538:2538 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2560:2565 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2571:2571 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2539:2559 caesium.ghost_state <> loc_in_bounds_shorten thm
+R2577:2592 stdpp.list_basics list length_replicate thm
+R2616:2619 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R2627:2638 caesium.loc <> offset_loc_1 thm
+R2662:2677 caesium.ghost_state <> heap_mapsto_cons thm
+prf 2765:2788 <> subsume_array_zero_bytes
+binder 2790:2790 <> A:19
+binder 2792:2792 <> M:20
+binder 2794:2794 <> l:21
+binder 2796:2796 <> n:22
+binder 2798:2798 <> m:23
+binder 2800:2801 <> ly:24
+binder 2803:2803 <> T:25
+R2811:2811 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R2905:2914 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R2812:2815 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R2817:2818 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+binder 2816:2816 <> x:26
+R2834:2838 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R2819:2821 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R2831:2833 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R2823:2825 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2822:2822 contiki.lib.src.lib.memset.memset_extra <> m:23 var
+R2863:2867 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R2839:2841 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R2860:2862 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R2856:2858 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2842:2848 caesium.layout <> ly_size proj
+R2851:2852 contiki.lib.src.lib.memset.memset_extra <> ly:24 var
+R2854:2854 contiki.lib.src.lib.memset.memset_extra <> x:26 var
+R2859:2859 contiki.lib.src.lib.memset.memset_extra <> n:22 var
+R2897:2901 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R2868:2870 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R2894:2896 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R2872:2889 caesium.loc <> ::stdpp_scope:x_'`has_layout_loc`'_x not
+R2871:2871 contiki.lib.src.lib.memset.memset_extra <> l:21 var
+R2890:2891 contiki.lib.src.lib.memset.memset_extra <> ly:24 var
+R2893:2893 contiki.lib.src.lib.memset.memset_extra <> x:26 var
+R2902:2902 contiki.lib.src.lib.memset.memset_extra <> T:25 var
+R2904:2904 contiki.lib.src.lib.memset.memset_extra <> x:26 var
+R2915:2921 lithium.definitions <> subsume def
+R3046:3046 contiki.lib.src.lib.memset.memset_extra <> T:25 var
+R3008:3010 Stdlib.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R3016:3017 Stdlib.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R3015:3015 contiki.lib.src.lib.memset.memset_extra <> A:19 var
+binder 3011:3011 <> x:27
+R3019:3026 refinedc.typing.type <> ::bi_scope:x_'◁ₗ'_x not
+R3027:3036 contiki.lib.src.lib.memset.memset_def <> zero_bytes abbrev
+R3039:3040 contiki.lib.src.lib.memset.memset_extra <> ly:24 var
+R3042:3042 contiki.lib.src.lib.memset.memset_extra <> x:27 var
+R3018:3018 contiki.lib.src.lib.memset.memset_extra <> l:21 var
+R2997:2997 contiki.lib.src.lib.memset.memset_extra <> M:20 var
+R2925:2932 refinedc.typing.type <> ::bi_scope:x_'◁ₗ'_x not
+R2933:2937 refinedc.typing.array <> array def
+R2939:2940 caesium.int_type <> u8 def
+R2967:2970 Corelib.Init.Datatypes <> ::list_scope:x_'++'_x not
+R2943:2951 stdpp.list_basics list replicate def
+R2957:2959 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R2960:2962 refinedc.typing.int <> int def
+R2964:2965 caesium.int_type <> u8 def
+R2953:2953 contiki.lib.src.lib.memset.memset_extra <> n:22 var
+R2971:2979 stdpp.list_basics list replicate def
+R2984:2989 refinedc.typing.bytes <> uninit abbrev
+R2991:2992 caesium.int_type <> u8 def
+R2981:2981 contiki.lib.src.lib.memset.memset_extra <> m:23 var
+R2924:2924 contiki.lib.src.lib.memset.memset_extra <> l:21 var
+R3126:3135 stdpp.base <> right_id_L thm
+R3152:3152 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3169:3174 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3179:3179 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R3153:3168 contiki.lib.src.lib.memset.memset_extra <> array_zero_bytes thm
+R3261:3274 caesium.val <> has_layout_val def
+def 3309:3337 <> subsume_array_zero_bytes_inst
+R3342:3351 lithium.proof_state <> :::'[instance'_x_']' not
+R3376:3376 lithium.proof_state <> :::'[instance'_x_']' not
+R3352:3375 contiki.lib.src.lib.memset.memset_extra <> subsume_array_zero_bytes thm
+R3406:3434 contiki.lib.src.lib.memset.memset_extra <> subsume_array_zero_bytes_inst def
+R3445:3450 contiki.lib.src.lib.memset.memset_extra memset <> sec
+R3488:3506 lithium.base <> list_subequiv_split thm

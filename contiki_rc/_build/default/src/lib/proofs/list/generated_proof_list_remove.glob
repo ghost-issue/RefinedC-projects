@@ -1,0 +1,120 @@
+DIGEST 57bc89051df42aa187f25d06ab1d621b
+Fcontiki.lib.src.lib.list.generated_proof_list_remove
+R36:41 refinedc.typing.typing <> <> lib
+R89:102 contiki.lib.src.lib.list.generated_code <> <> lib
+R150:163 contiki.lib.src.lib.list.generated_spec <> <> lib
+R213:222 contiki.lib.src.lib.memset.memset_def <> <> lib
+R270:277 contiki.lib.src.lib.list.list_def <> <> lib
+R325:334 contiki.lib.src.lib.list.list_extra <> <> lib
+sec 417:433 <> proof_list_remove
+R449:453 refinedc.typing.type <> typeG class
+R462:468 refinedc.typing.globals <> globalG class
+R470:471 contiki.lib.src.lib.list.generated_proof_list_remove <> Σ:1 var
+prf 524:539 <> type_list_remove
+R548:551 iris.bi.interface <> ::stdpp_scope:'⊢'_x not
+R552:565 refinedc.typing.function <> typed_function def
+R567:582 contiki.lib.src.lib.list.generated_code <> impl_list_remove def
+R585:603 contiki.lib.src.lib.list.generated_spec <> type_of_list_remove def
+R1265:1268 stdpp.gmap <> gmap rec
+R1277:1281 iris.base_logic.lib.iprop iProp_solution iProp abbrev
+R1283:1284 contiki.lib.src.lib.list.generated_proof_list_remove <> proof_list_remove.Σ var
+R1270:1274 caesium.lang <> label def
+R1242:1250 stdpp.base <> ::stdpp_scope:x_'$'_x not
+R1251:1253 stdpp.base <> ::stdpp_scope:'∅' not
+R803:805 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R810:821 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R1235:1241 stdpp.base <> ::stdpp_scope:'<['_x_':='_x_']>' not
+R822:825 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R833:842 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R830:832 caesium.val <> val def
+binder 826:826 <> v:4
+R843:846 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R861:870 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R853:856 Corelib.Init.Datatypes <> list ind
+R858:860 caesium.loc <> loc def
+binder 847:849 <> ps1:5
+R871:874 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R889:898 iris.bi.interface <> ::bi_scope:'∃'_x_'..'_x_','_x not
+R881:884 Corelib.Init.Datatypes <> list ind
+R886:888 caesium.loc <> loc def
+binder 875:877 <> ps2:6
+R950:962 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R907:915 refinedc.typing.type <> ::bi_scope:x_'◁ₗ'_x not
+R949:949 refinedc.typing.type <> ::bi_scope:x_'◁ₗ'_x not
+R920:923 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R948:948 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R924:947 refinedc.typing.own <> ::bi_scope:'&own' not
+R930:938 contiki.lib.src.lib.list.list_def <> node_item def
+R1004:1016 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R971:979 refinedc.typing.type <> ::bi_scope:x_'◁ₗ'_x not
+R1003:1003 refinedc.typing.type <> ::bi_scope:x_'◁ₗ'_x not
+R981:984 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R1002:1002 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R985:1001 refinedc.typing.own <> ::bi_scope:'&own' not
+R991:994 contiki.lib.src.lib.list.list_extra <> lseg def
+R996:998 contiki.lib.src.lib.list.generated_proof_list_remove <> ps1:5 var
+R1000:1000 contiki.lib.src.lib.list.generated_proof_list_remove <> v:4 var
+R1062:1074 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R1024:1032 refinedc.typing.type <> ::bi_scope:x_'◁ₗ'_x not
+R1061:1061 refinedc.typing.type <> ::bi_scope:x_'◁ₗ'_x not
+R1033:1040 refinedc.typing.singleton <> at_value def
+R1043:1043 contiki.lib.src.lib.list.generated_proof_list_remove <> v:4 var
+R1050:1053 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R1059:1059 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R1054:1058 contiki.lib.src.lib.list.generated_spec <> ilist def
+R1047:1049 contiki.lib.src.lib.list.generated_proof_list_remove <> ps2:6 var
+R1170:1182 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R1082:1090 refinedc.typing.type <> ::bi_scope:x_'◁ₗ'_x not
+R1169:1169 refinedc.typing.type <> ::bi_scope:x_'◁ₗ'_x not
+R1091:1091 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R1100:1104 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R1168:1168 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R1105:1113 refinedc.typing.optional <> optionalO def
+R1164:1167 refinedc.typing.own <> null def
+R1116:1118 Stdlib.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+R1120:1131 Stdlib.Unicode.Utf8_core <> :::'λ'_x_'..'_x_','_x not
+binder 1119:1119 <> q:7
+R1133:1136 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R1152:1152 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R1137:1151 refinedc.typing.own <> ::bi_scope:'&own' not
+R1143:1150 contiki.lib.src.lib.list.list_def <> node_ref def
+R1132:1132 contiki.lib.src.lib.list.generated_proof_list_remove <> q:7 var
+R1092:1095 stdpp.list_basics list last def
+R1097:1099 contiki.lib.src.lib.list.generated_proof_list_remove <> ps1:5 var
+R1204:1216 iris.bi.interface <> ::bi_scope:x_'∗'_x not
+R1183:1185 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R1201:1203 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R1188:1190 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1194:1197 Corelib.Init.Datatypes <> ::list_scope:x_'++'_x not
+R1191:1193 contiki.lib.src.lib.list.generated_proof_list_remove <> ps1:5 var
+R1198:1200 contiki.lib.src.lib.list.generated_proof_list_remove <> ps2:6 var
+R1217:1219 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R1232:1234 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R1224:1228 stdpp.base <> ::stdpp_scope:x_'∉'_x not
+R1229:1231 contiki.lib.src.lib.list.generated_proof_list_remove <> ps1:5 var
+R1297:1299 Corelib.Init.Datatypes <> nil constr
+binder 826:826 <> v:8
+binder 847:849 <> ps1:9
+binder 875:877 <> ps2:10
+R996:998 contiki.lib.src.lib.list.generated_proof_list_remove <> ps1:9 var
+R1000:1000 contiki.lib.src.lib.list.generated_proof_list_remove <> v:8 var
+R1043:1043 contiki.lib.src.lib.list.generated_proof_list_remove <> v:8 var
+R1047:1049 contiki.lib.src.lib.list.generated_proof_list_remove <> ps2:10 var
+binder 1119:1119 <> q:11
+R1132:1132 contiki.lib.src.lib.list.generated_proof_list_remove <> q:11 var
+R1097:1099 contiki.lib.src.lib.list.generated_proof_list_remove <> ps1:9 var
+R1191:1193 contiki.lib.src.lib.list.generated_proof_list_remove <> ps1:9 var
+R1198:1200 contiki.lib.src.lib.list.generated_proof_list_remove <> ps2:10 var
+R1229:1231 contiki.lib.src.lib.list.generated_proof_list_remove <> ps1:9 var
+R8329:8334 lithium.proof_state <> LET_ID def
+R2933:2948 refinedc.typing.automation.proof_state <> CURRENT_LOCATION def
+R2950:2950 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R2953:2953 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R2955:2958 Corelib.Init.Datatypes <> true constr
+R2928:2929 Stdlib.Program.Syntax <> :::'()' not
+R43258:43262 Corelib.Program.Basics <> const def
+R43264:43268 stdpp.base <> ::type_scope:'False' not
+R3235:3255 refinedc.typing.automation.proof_state <> CASE_DISTINCTION_INFO def
+R3229:3230 Stdlib.Program.Syntax <> :::'()' not
+R1732:1741 stdpp.base <> inhabitant meth
+R1799:1815 contiki.lib.src.lib.list.generated_proof_list_remove proof_list_remove <> sec

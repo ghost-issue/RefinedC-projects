@@ -1,0 +1,40 @@
+DIGEST 5d9cce41dfa62ce398dfbe3bfb73eb32
+Fcontiki.lib.src.lib.list.generated_proof_list_push
+R36:41 refinedc.typing.typing <> <> lib
+R89:102 contiki.lib.src.lib.list.generated_code <> <> lib
+R150:163 contiki.lib.src.lib.list.generated_spec <> <> lib
+R213:222 contiki.lib.src.lib.memset.memset_def <> <> lib
+R270:277 contiki.lib.src.lib.list.list_def <> <> lib
+R325:334 contiki.lib.src.lib.list.list_extra <> <> lib
+sec 417:431 <> proof_list_push
+R447:451 refinedc.typing.type <> typeG class
+R460:466 refinedc.typing.globals <> globalG class
+R468:469 contiki.lib.src.lib.list.generated_proof_list_push <> Σ:1 var
+prf 520:533 <> type_list_push
+R557:559 caesium.loc <> loc def
+binder 536:553 <> global_list_remove:4
+R648:657 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R587:594 refinedc.typing.type <> ::bi_scope:x_'◁ᵥ'_x not
+R613:615 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R616:627 refinedc.typing.function <> function_ptr def
+R629:647 contiki.lib.src.lib.list.generated_spec <> type_of_list_remove def
+R595:612 contiki.lib.src.lib.list.generated_proof_list_push <> global_list_remove:4 var
+R569:586 contiki.lib.src.lib.list.generated_proof_list_push <> global_list_remove:4 var
+R658:671 refinedc.typing.function <> typed_function def
+R674:687 contiki.lib.src.lib.list.generated_code <> impl_list_push def
+R689:706 contiki.lib.src.lib.list.generated_proof_list_push <> global_list_remove:4 var
+R710:726 contiki.lib.src.lib.list.generated_spec <> type_of_list_push def
+R922:925 stdpp.gmap <> gmap rec
+R934:938 iris.base_logic.lib.iprop iProp_solution iProp abbrev
+R940:941 contiki.lib.src.lib.list.generated_proof_list_push <> proof_list_push.Σ var
+R927:931 caesium.lang <> label def
+R908:910 stdpp.base <> ::stdpp_scope:'∅' not
+R954:956 Corelib.Init.Datatypes <> nil constr
+R8329:8334 lithium.proof_state <> LET_ID def
+R2933:2948 refinedc.typing.automation.proof_state <> CURRENT_LOCATION def
+R2950:2950 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R2953:2953 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R2955:2958 Corelib.Init.Datatypes <> true constr
+R2928:2929 Stdlib.Program.Syntax <> :::'()' not
+R1281:1290 stdpp.base <> inhabitant meth
+R1346:1360 contiki.lib.src.lib.list.generated_proof_list_push proof_list_push <> sec

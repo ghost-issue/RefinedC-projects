@@ -1,0 +1,4 @@
+DIGEST cfe2e4a828e788e2cd0d0e245a68dc2b
+Faxioms_memset
+R40:61 contiki.lib.src.lib.memset.generated_proof_memset <> <> lib
+R82:115 contiki.lib.src.lib.memset.generated_proof_memset <> type_memset thm

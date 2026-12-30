@@ -1,0 +1,180 @@
+DIGEST f97cb1f41addf489a4edf8d96bcc0404
+Fcontiki.common.ptr_eq
+R33:36 iris.algebra.auth <> <> lib
+R38:41 iris.algebra.gmap <> <> lib
+R43:46 iris.algebra.frac <> <> lib
+R48:52 iris.algebra.agree <> <> lib
+R54:57 iris.algebra.csum <> <> lib
+R96:101 refinedc.typing.typing <> <> lib
+sec 491:496 <> ptr_eq
+R512:516 refinedc.typing.type <> typeG class
+prf 673:691 <> heap_mapsto_addr_ne
+binder 693:694 <> l1:3
+binder 696:697 <> l2:4
+binder 699:700 <> v1:5
+binder 702:703 <> v2:6
+R720:724 Stdlib.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R713:717 Stdlib.Unicode.Utf8_core <> ::type_scope:x_'≠'_x not
+R711:712 contiki.common.ptr_eq <> v1:5 var
+R718:719 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R734:738 Stdlib.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R727:731 Stdlib.Unicode.Utf8_core <> ::type_scope:x_'≠'_x not
+R725:726 contiki.common.ptr_eq <> v2:6 var
+R732:733 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R748:753 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R741:745 caesium.ghost_state <> ::bi_scope:x_'↦'_x not
+R739:740 contiki.common.ptr_eq <> l1:3 var
+R746:747 contiki.common.ptr_eq <> v1:5 var
+R763:768 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R756:760 caesium.ghost_state <> ::bi_scope:x_'↦'_x not
+R754:755 contiki.common.ptr_eq <> l2:4 var
+R761:762 contiki.common.ptr_eq <> v2:6 var
+R769:771 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R785:787 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R776:780 Stdlib.Unicode.Utf8_core <> ::type_scope:x_'≠'_x not
+R774:775 stdpp.base <> :::x_'.2' not
+R772:773 contiki.common.ptr_eq <> l1:3 var
+R783:784 stdpp.base <> :::x_'.2' not
+R781:782 contiki.common.ptr_eq <> l2:4 var
+R862:883 caesium.ghost_state <> heap_mapsto_cons_mbyte thm
+R885:904 caesium.ghost_state <> heap_mapsto_mbyte_eq def
+R907:927 caesium.ghost_state <> heap_mapsto_mbyte_def def
+R998:1017 caesium.ghost_state <> heap_mapsto_mbyte_st def
+R1038:1038 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1050:1055 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1063:1063 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1039:1049 iris.base_logic.lib.own <> own_valid_2 thm
+R1103:1114 iris.algebra.auth <> auth_frag_op thm
+R1116:1130 iris.algebra.auth <> auth_frag_valid thm
+R1132:1148 iris.algebra.gmap <> singleton_op thm
+R1150:1169 iris.algebra.gmap <> singleton_valid thm
+R1185:1194 iris.algebra.cmra <> pair_valid thm
+R1198:1207 iris.algebra.cmra <> pair_valid thm
+R1233:1243 iris.algebra.cmra <> exclusive_l thm
+R1249:1253 iris.algebra.frac <> fracR canonstruc
+prf 1324:1332 <> wp_ptr_eq
+R1339:1343 iris.base_logic.lib.iprop iProp_solution iProp abbrev
+R1345:1346 contiki.common.ptr_eq <> ptr_eq.Σ var
+binder 1335:1335 <> P:7
+R1358:1360 caesium.loc <> loc def
+binder 1350:1351 <> l1:8
+binder 1353:1354 <> l2:9
+binder 1363:1363 <> b:10
+R1373:1377 Stdlib.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R1370:1372 caesium.val <> val def
+R1382:1386 Stdlib.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R1378:1381 refinedc.typing.type <> type rec
+R1387:1391 iris.base_logic.lib.iprop iProp_solution iProp abbrev
+R1393:1394 contiki.common.ptr_eq <> ptr_eq.Σ var
+binder 1366:1366 <> T:11
+binder 1397:1398 <> Φ:12
+R1406:1406 Stdlib.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R1431:1436 Stdlib.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R1408:1412 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R1407:1407 contiki.common.ptr_eq <> P:7 var
+R1413:1425 caesium.ghost_state <> loc_in_bounds def
+R1427:1428 contiki.common.ptr_eq <> l1:8 var
+R1437:1437 Stdlib.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R1462:1471 Stdlib.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R1439:1443 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R1438:1438 contiki.common.ptr_eq <> P:7 var
+R1444:1456 caesium.ghost_state <> loc_in_bounds def
+R1458:1459 contiki.common.ptr_eq <> l2:9 var
+R1472:1472 Stdlib.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R1497:1502 Stdlib.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R1474:1478 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R1473:1473 contiki.common.ptr_eq <> P:7 var
+R1479:1493 caesium.ghost_state <> alloc_alive_loc def
+R1495:1496 contiki.common.ptr_eq <> l1:8 var
+R1503:1503 Stdlib.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R1528:1537 Stdlib.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R1505:1509 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R1504:1504 contiki.common.ptr_eq <> P:7 var
+R1510:1524 caesium.ghost_state <> alloc_alive_loc def
+R1526:1527 contiki.common.ptr_eq <> l2:9 var
+R1538:1538 Stdlib.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R1580:1589 Stdlib.Unicode.Utf8_core <> ::type_scope:x_'→'_x not
+R1540:1544 iris.bi.interface <> ::stdpp_scope:x_'⊢'_x not
+R1539:1539 contiki.common.ptr_eq <> P:7 var
+R1545:1547 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R1577:1579 iris.bi.interface <> ::bi_scope:'⌜'_x_'⌝' not
+R1549:1551 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1548:1548 contiki.common.ptr_eq <> b:10 var
+R1552:1562 stdpp.decidable <> bool_decide def
+R1569:1571 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1567:1568 stdpp.base <> :::x_'.2' not
+R1565:1566 contiki.common.ptr_eq <> l1:8 var
+R1574:1575 stdpp.base <> :::x_'.2' not
+R1572:1573 contiki.common.ptr_eq <> l2:9 var
+R1591:1596 iris.bi.interface <> ::stdpp_scope:x_'-∗'_x not
+R1590:1590 contiki.common.ptr_eq <> P:7 var
+R1597:1597 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R1648:1658 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R1599:1604 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R1598:1598 contiki.common.ptr_eq <> P:7 var
+R1605:1605 contiki.common.ptr_eq <> T:11 var
+R1633:1635 refinedc.typing.type <> ::bi_scope:x_'@'_x not
+R1636:1642 refinedc.typing.boolean <> boolean abbrev
+R1644:1646 caesium.int_type <> i32 def
+R1632:1632 contiki.common.ptr_eq <> b:10 var
+R1608:1610 caesium.val <> i2v def
+R1613:1621 stdpp.numbers <> bool_to_Z def
+R1623:1623 contiki.common.ptr_eq <> b:10 var
+R1626:1628 caesium.int_type <> i32 def
+R1659:1659 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R1703:1713 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R1660:1663 iris.bi.interface <> ::bi_scope:'∀'_x_'..'_x_','_x not
+R1668:1669 iris.bi.interface <> ::bi_scope:'∀'_x_'..'_x_','_x not
+binder 1664:1664 <> v:13
+binder 1666:1667 <> ty:14
+R1681:1686 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R1671:1678 refinedc.typing.type <> ::bi_scope:x_'◁ᵥ'_x not
+R1679:1680 contiki.common.ptr_eq <> ty:14 var
+R1670:1670 contiki.common.ptr_eq <> v:13 var
+R1693:1698 iris.bi.interface <> ::bi_scope:x_'-∗'_x not
+R1687:1687 contiki.common.ptr_eq <> T:11 var
+R1691:1692 contiki.common.ptr_eq <> ty:14 var
+R1689:1689 contiki.common.ptr_eq <> v:13 var
+R1699:1700 contiki.common.ptr_eq <> Φ:12 var
+R1702:1702 contiki.common.ptr_eq <> v:13 var
+R1714:1716 iris.bi.weakestpre <> ::bi_scope:'WP'_x_'{{'_x_'}'_'}' not
+R1763:1766 iris.bi.weakestpre <> ::bi_scope:'WP'_x_'{{'_x_'}'_'}' not
+R1769:1771 iris.bi.weakestpre <> ::bi_scope:'WP'_x_'{{'_x_'}'_'}' not
+R1717:1721 caesium.lang <> BinOp constr
+R1724:1727 caesium.lang <> EqOp constr
+R1729:1731 caesium.int_type <> i32 def
+R1734:1738 caesium.struct <> PtrOp constr
+R1740:1744 caesium.struct <> PtrOp constr
+R1747:1749 caesium.lang <> Val constr
+R1751:1752 contiki.common.ptr_eq <> l1:8 var
+R1756:1758 caesium.lang <> Val constr
+R1760:1761 contiki.common.ptr_eq <> l2:9 var
+R1767:1768 contiki.common.ptr_eq <> Φ:12 var
+R1843:1843 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1847:1852 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1857:1857 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1878:1878 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1882:1887 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1892:1892 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1917:1917 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1920:1925 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1930:1930 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R1959:1979 caesium.val <> val_of_Z_bool_is_Some thm
+R1981:1984 Corelib.Init.Datatypes <> None constr
+R1986:1988 caesium.int_type <> i32 def
+R1991:2001 stdpp.decidable <> bool_decide def
+R2008:2010 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2006:2007 stdpp.base <> :::x_'.2' not
+R2013:2014 stdpp.base <> :::x_'.2' not
+R2030:2041 caesium.lifting <> wp_ptr_relop thm
+R2054:2066 caesium.val <> val_to_of_loc thm
+R2077:2089 caesium.val <> val_to_of_loc thm
+R2199:2199 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2204:2209 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2214:2214 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2229:2231 caesium.val <> i2v def
+R2251:2251 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2257:2262 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2270:2270 iris.proofmode.ltac_tactics <> :::'('_x_'with'_x_')' not
+R2315:2325 caesium.val <> val_to_of_Z thm
+R2345:2350 contiki.common.ptr_eq ptr_eq <> sec
